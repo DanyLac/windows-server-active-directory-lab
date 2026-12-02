@@ -73,11 +73,30 @@ Le laboratoire est composé de deux machines virtuelles :
 
 ![Informations système](https://github.com/user-attachments/assets/30776ab4-3e59-4f84-a0ba-629213d92d36)
 
-### ⏳ Mission 03 — Installation de Windows 11
+✅ Mission 03 — Installation de Windows 11
 
-- Installation de Windows 11 sur `PC-CLIENT01`.
-- Configuration initiale du poste client.
-- Vérification du bon fonctionnement de la machine.
+Installation de Windows 11 sur PC-CLIENT01.
+
+Édition : Windows 11 Professionnel.
+
+Version : 26H2.
+
+Build : 26300.9457.
+
+Architecture : 64 bits.
+
+Mémoire vive : 4 Go.
+
+Configuration initiale du poste client.
+
+Vérification du bon fonctionnement de Windows.
+
+Captures d'écran
+Informations système — PC-CLIENT01
+<img width="1056" height="786" alt="image" src="https://github.com/user-attachments/assets/1b4e15c1-8017-4096-a465-49f9c7ce7dca" />
+<img width="1128" height="769" alt="image" src="https://github.com/user-attachments/assets/fc88e3a5-f797-4442-a020-c2097a75c45a" />
+
+
 
 ### 🔜 Missions suivantes
 
