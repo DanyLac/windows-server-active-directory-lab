@@ -108,5 +108,4 @@ Chaque mission est documentée progressivement avec les configurations réalisé
 ---
 
 **Projet personnel d'apprentissage — Administration systèmes et réseaux.**
-<img width="1130" height="855" alt="image" src="https://github.com/user-attachments/assets/ce5674b6-d0ed-4e03-815c-8b9a40c7e883" />
-<img width="1054" height="836" alt="image" src="https://github.com/user-attachments/assets/30776ab4-3e59-4f84-a0ba-629213d92d36" />
+
